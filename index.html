@@ -199,7 +199,7 @@ table{border-collapse:collapse;width:100%;font-size:.82rem;color:var(--mut);marg
 <section id="tentang" style="background:var(--chd)"><div class="wrap ab">
   <div>
     <h2 class="hd sil">Dari lapangan, jalanan, dan budaya kita</h2>
-    <p>Kalcera lahir dari keyakinan bahwa performa dan gaya tidak perlu dipilih salah satu. Setiap potongan kami dijahit di gowa dengan bahan dry-fit yang ringan, cepat kering, dan tahan dipakai latihan maupun nongkrong.</p>
+    <p>Kalcera lahir dari keyakinan bahwa performa dan gaya tidak perlu dipilih salah satu. Setiap potongan kami dijahit di Indonesia dengan bahan dry-fit yang ringan, cepat kering, dan tahan dipakai latihan maupun nongkrong.</p>
     <p>Kami bangga memakai tenaga dan pabrik lokal, karena bergerak bersama budaya sendiri adalah cara terbaik untuk maju.</p>
   </div>
   <div class="emb"><svg viewBox="0 0 40 40" aria-label="Emblem Kalcera"><use href="#k"/></svg></div>
@@ -223,10 +223,10 @@ table{border-collapse:collapse;width:100%;font-size:.82rem;color:var(--mut);marg
   <div class="fg">
     <div><div class="logo"><svg width="34" height="34" viewBox="0 0 40 40"><use href="#k"/></svg><span><b class="sil">KALCERA</b><small>SPORT</small></span></div><p style="color:var(--mut);font-size:.92rem">Premium Indonesian Athletic Streetwear.</p></div>
     <div><h4>Belanja</h4><ul><li><button onclick="setC('Kaos')">Kaos</button></li><li><button onclick="setC('Hoodie &amp; Jaket')">Hoodie dan jaket</button></li><li><button onclick="setC('Celana Pendek')">Celana pendek</button></li><li><button onclick="setC('Aksesoris')">Aksesoris</button></li></ul></div>
-    <div><h4>Kontak</h4><ul><li><a href="https://wa.me/6281234567890" target="_blank" rel="noopener">WhatsApp 0858-2342-1055</a></li><li><a href="mailto:halo@kalcera.id">halo@kalcera.id</a></li><li><a href="https://instagram.com/kalcerasport" target="_blank" rel="noopener">Instagram @asm4r_ar</a></li></ul></div>
+    <div><h4>Kontak</h4><ul><li><a href="https://wa.me/6285823421055" target="_blank" rel="noopener">WhatsApp 0858-2342-1055</a></li><li><a href="https://www.instagram.com/asm4r_ar" target="_blank" rel="noopener">Instagram @asm4r_ar</a></li></ul></div>
     <div><h4>Dapatkan info rilis terbaru</h4><form class="nl" onsubmit="event.preventDefault();this.reset();toast('Terima kasih, kamu sudah terdaftar')"><input type="email" required placeholder="Email kamu" aria-label="Email"><button class="btn" style="padding:10px 16px">Daftar</button></form></div>
   </div>
-  <div class="cp">© 2026 Kalcera Sport. Made in tante gw.</div>
+  <div class="cp">© 2026 Kalcera Sport. Made in Indonesia.</div>
 </div></footer>
 
 <!-- ===== Overlay: detail produk & checkout ===== -->
@@ -329,7 +329,7 @@ $('#mb').innerHTML=`<button class="x" aria-label="Tutup" onclick="closeM()">×</
 <label for="al">Alamat pengiriman</label><textarea id="al" rows="3" required minlength="10" maxlength="250" autocomplete="street-address"></textarea>
 <label for="by">Metode pembayaran</label><select id="by"><option>Transfer Bank</option><option>QRIS</option><option>COD</option></select>
 <p class="rs">${cart.reduce((a,i)=>a+i.q,0)} barang · Total <b>${rp(total())}</b></p><button class="btn" style="width:100%">Pesan lewat WhatsApp</button></form>`;$('#md').classList.add('s');$('#mb .x').focus()}
-const SELLER='6281234567890'; /* ganti dengan nomor WhatsApp toko */
+const SELLER='6285823421055'; /* ganti dengan nomor WhatsApp toko */
 function send(e){e.preventDefault();
 const l=cart.map(i=>{const p=P.find(x=>x.id===i.id);return `- ${p.n} (${i.s}, ${i.c}) x${i.q} = ${rp(p.p*i.q)}`}).join('\n');
 const t=`Halo Kalcera Sport, saya mau pesan:\n${l}\n\nTotal: ${rp(total())}\nNama: ${$('#nm').value}\nWhatsApp: ${$('#wa').value}\nAlamat: ${$('#al').value}\nPembayaran: ${$('#by').value}`;
